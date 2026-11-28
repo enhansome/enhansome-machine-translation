@@ -112,7 +112,7 @@
             "open_issues": 138,
             "owner": "LibreTranslate",
             "repo": "LibreTranslate",
-            "stars": 17871,
+            "stars": 17872,
             "topics": [
               "api",
               "machine",
@@ -135,8 +135,8 @@
             "id": 253849484,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-17T11:27:48Z",
-            "open_issues": 173,
+            "last_commit": "2026-11-28T14:49:35Z",
+            "open_issues": 169,
             "owner": "argosopentech",
             "repo": "argos-translate",
             "stars": 6698,
@@ -169,7 +169,7 @@
             "open_issues": 53,
             "owner": "XapaJIaMnu",
             "repo": "translateLocally",
-            "stars": 645,
+            "stars": 648,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:02.841Z"
@@ -289,7 +289,7 @@
             "open_issues": 1351,
             "owner": "facebookresearch",
             "repo": "fairseq",
-            "stars": 32207,
+            "stars": 32206,
             "topics": [
               "artificial-intelligence",
               "python",
@@ -1075,7 +1075,7 @@
             "open_issues": 273,
             "owner": "tensorflow",
             "repo": "nmt",
-            "stars": 6456,
+            "stars": 6454,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:02.841Z"
@@ -1106,7 +1106,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:30:16.048Z",
+    "last_updated": "2026-11-28T17:12:35.254Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Machine Translation frameworks, libraries, software and papers",
