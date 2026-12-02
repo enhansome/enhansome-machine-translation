@@ -108,11 +108,11 @@
             "id": 322921248,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-25T17:13:44Z",
+            "last_commit": "2026-12-01T07:52:03Z",
             "open_issues": 137,
             "owner": "LibreTranslate",
             "repo": "LibreTranslate",
-            "stars": 17891,
+            "stars": 17898,
             "topics": [
               "api",
               "machine",
@@ -139,7 +139,7 @@
             "open_issues": 181,
             "owner": "argosopentech",
             "repo": "argos-translate",
-            "stars": 6701,
+            "stars": 6708,
             "topics": [
               "language-models",
               "linux",
@@ -169,7 +169,7 @@
             "open_issues": 53,
             "owner": "XapaJIaMnu",
             "repo": "translateLocally",
-            "stars": 648,
+            "stars": 649,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:02.841Z"
@@ -289,7 +289,7 @@
             "open_issues": 1351,
             "owner": "facebookresearch",
             "repo": "fairseq",
-            "stars": 32207,
+            "stars": 32209,
             "topics": [
               "artificial-intelligence",
               "python",
@@ -1106,7 +1106,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:41:46.670Z",
+    "last_updated": "2026-12-02T06:11:59.625Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Machine Translation frameworks, libraries, software and papers",
@@ -1115,7 +1115,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-07T10:53:08Z",
-      "open_issues": 12,
+      "open_issues": 13,
       "owner": "maidis",
       "repo": "awesome-machine-translation",
       "stars": 203,
