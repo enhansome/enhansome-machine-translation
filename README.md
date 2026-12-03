@@ -1,6 +1,6 @@
 # Awesome Machine Translation with stars
 
-A list of awesome Machine Translation frameworks, libraries, software and papers. Inspired by [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,951 | 🐛 43 | 🌐 Python | 📅 2026-11-30.
+A list of awesome Machine Translation frameworks, libraries, software and papers. Inspired by [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,956 | 🐛 45 | 🌐 Python | 📅 2026-11-30.
 
 If you want to contribute to this list (please do), send me a pull request or contact me [@anilozbek](https://twitter.com/anilozbek). Also, a listed repository should be deprecated if:
 
@@ -39,8 +39,8 @@ You can also find an updated list of machine translation frameworks, libraries, 
 
 ## Applications 💻
 
-* [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ⭐ 17,898 | 🐛 137 | 🌐 Python | 📅 2026-12-01 - A free and open source machine translation API.
-* [Argos Translate](https://github.com/argosopentech/argos-translate) ⭐ 6,708 | 🐛 181 | 🌐 Python | 📅 2026-11-28 - An open-source offline translation library written in Python. Uses OpenNMT for translations, SentencePiece for tokenization, Stanza for sentence boundary detection, and PyQt for GUI.
+* [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) ⭐ 17,906 | 🐛 137 | 🌐 Python | 📅 2026-12-01 - A free and open source machine translation API.
+* [Argos Translate](https://github.com/argosopentech/argos-translate) ⭐ 6,710 | 🐛 184 | 🌐 Python | 📅 2026-11-28 - An open-source offline translation library written in Python. Uses OpenNMT for translations, SentencePiece for tokenization, Stanza for sentence boundary detection, and PyQt for GUI.
 * [translateLocally](https://github.com/XapaJIaMnu/translateLocally) ⭐ 649 | 🐛 53 | 🌐 C++ | 📅 2025-03-30 - A fast and secure translation on your local machine, powered by marian and Bergamot.
 * [DesktopTranslator](https://github.com/ymoslem/DesktopTranslator) ⭐ 105 | 🐛 3 | 🌐 Python | 📅 2026-11-24 - A local cross-platform machine translation GUI, based on CTranslate2.
 * [LibreOffice Translate](https://github.com/lernapparat/lotranslate) ⭐ 72 | 🐛 3 | 🌐 Python | 📅 2020-11-04 - An extension providing neural machine translation for LibreOffice with a single click.
@@ -146,7 +146,7 @@ You can also find an updated list of machine translation frameworks, libraries, 
 ## Tools 🛠
 
 * [MTData](https://github.com/thammegowda/mtdata) ⭐ 167 | 🐛 20 | 🌐 Python | 📅 2026-04-13 - A tool that locates, downloads, and extracts machine translation corpora.
-* [OpusFilter](https://github.com/Helsinki-NLP/OpusFilter) ⭐ 116 | 🐛 5 | 🌐 Python | 📅 2026-11-18 - A tool for filtering and combining parallel corpora.
+* [OpusFilter](https://github.com/Helsinki-NLP/OpusFilter) ⭐ 116 | 🐛 5 | 🌐 Python | 📅 2026-12-02 - A tool for filtering and combining parallel corpora.
 * [Corpora Cleaning Tools](https://github.com/M4t1ss/parallel-corpora-tools) ⭐ 42 | 🐛 1 | 🌐 PHP | 📅 2023-12-19 - Tools for filtering and cleaning parallel and monolingual corpora in order to train better (neural) machine translation systems.
 * [ai-i18n](https://github.com/i18n-actions/ai-i18n) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-19 - GitHub Action that automatically translates i18n files (XLIFF, JSON) using LLM providers (Anthropic, OpenAI, Ollama) with glossary support and change detection.
 * [MT-Tools](https://github.com/ymoslem/MT-Tools) ⭐ 11 | 🐛 0 | 📅 2022-07-26 - A collection of common machine translation tools.
@@ -164,4 +164,4 @@ You can also find an updated list of machine translation frameworks, libraries, 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

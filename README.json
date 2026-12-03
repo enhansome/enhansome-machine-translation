@@ -112,7 +112,7 @@
             "open_issues": 137,
             "owner": "LibreTranslate",
             "repo": "LibreTranslate",
-            "stars": 17898,
+            "stars": 17906,
             "topics": [
               "api",
               "machine",
@@ -136,10 +136,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-28T14:49:35Z",
-            "open_issues": 181,
+            "open_issues": 184,
             "owner": "argosopentech",
             "repo": "argos-translate",
-            "stars": 6708,
+            "stars": 6710,
             "topics": [
               "language-models",
               "linux",
@@ -289,7 +289,7 @@
             "open_issues": 1351,
             "owner": "facebookresearch",
             "repo": "fairseq",
-            "stars": 32209,
+            "stars": 32207,
             "topics": [
               "artificial-intelligence",
               "python",
@@ -912,7 +912,7 @@
             "id": 220001025,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-18T14:46:10Z",
+            "last_commit": "2026-12-02T20:35:31Z",
             "open_issues": 5,
             "owner": "Helsinki-NLP",
             "repo": "OpusFilter",
@@ -1075,7 +1075,7 @@
             "open_issues": 273,
             "owner": "tensorflow",
             "repo": "nmt",
-            "stars": 6454,
+            "stars": 6453,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:02.841Z"
@@ -1106,7 +1106,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:11:59.625Z",
+    "last_updated": "2026-12-03T10:43:24.508Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Machine Translation frameworks, libraries, software and papers",
@@ -1115,7 +1115,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-07T10:53:08Z",
-      "open_issues": 13,
+      "open_issues": 14,
       "owner": "maidis",
       "repo": "awesome-machine-translation",
       "stars": 203,
